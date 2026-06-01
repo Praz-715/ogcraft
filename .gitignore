@@ -1,0 +1,66 @@
+# ---- dependencies ----
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# ---- Next.js ----
+/.next/
+/out/
+/build
+next-env.d.ts
+
+# ---- production / misc ----
+/coverage
+*.tsbuildinfo
+
+# ---- env files (NEVER commit secrets: Clerk, Neon, Lemon Squeezy, Resend, Vercel Blob) ----
+.env
+.env*.local
+.env.development
+.env.production
+# keep an example for onboarding
+!.env.example
+
+# ---- Vercel ----
+.vercel
+
+# ---- Drizzle ORM ----
+# Commit seluruh /drizzle (SQL migrations + meta) — versioned untuk deploy.
+*.db
+*.sqlite
+
+# ---- logs ----
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# ---- testing ----
+/playwright-report
+/test-results
+/.nyc_output
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+*.pem
+.idea
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# ---- superdesign generated artifacts ----
+.superdesign/
+
+# ---- agent skills (per-machine; reinstall from skills-lock.json) ----
+# .claude/skills are Windows junctions into .agents/skills and don't survive clone.
+/.agents/
+/.claude/skills/
+# keep the lockfile so skills can be reproducibly reinstalled
+!skills-lock.json

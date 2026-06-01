@@ -1,0 +1,19 @@
+{
+  "Meta": {
+    "title": "OGCraft — Gambar OG keren dalam hitungan detik",
+    "description": "Generator gambar Open Graph visual dengan 30+ template, Google Fonts, dan brand kit."
+  },
+  "Landing": {
+    "tagline": "Buat gambar OG yang keren dalam hitungan detik.",
+    "subtitle": "Editor visual, 30+ template, pemilih font, dan API gratis.",
+    "ctaPrimary": "Buat gratis",
+    "ctaSecondary": "Lihat template",
+    "noLoginNeeded": "Tanpa login untuk mengunduh."
+  },
+  "Nav": {
+    "templates": "Template",
+    "pricing": "Harga",
+    "docs": "Dokumentasi",
+    "signIn": "Masuk"
+  }
+}

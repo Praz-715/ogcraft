@@ -1,0 +1,19 @@
+{
+  "Meta": {
+    "title": "OGCraft — Beautiful OG images in seconds",
+    "description": "Visual Open Graph image generator with 30+ templates, Google Fonts, and brand kits."
+  },
+  "Landing": {
+    "tagline": "Beautiful OG images in seconds.",
+    "subtitle": "Visual editor, 30+ templates, font picker, and a free API.",
+    "ctaPrimary": "Create for free",
+    "ctaSecondary": "Browse templates",
+    "noLoginNeeded": "No login needed to download."
+  },
+  "Nav": {
+    "templates": "Templates",
+    "pricing": "Pricing",
+    "docs": "Docs",
+    "signIn": "Sign in"
+  }
+}
